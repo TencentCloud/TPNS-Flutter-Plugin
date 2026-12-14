@@ -7,7 +7,7 @@
         tpns_flutter_plugin:
           git:
             url: https://github.com/TencentCloud/TPNS-Flutter-Plugin
-            ref: V1.3.8
+            ref: V1.3.9
 ```
 
 - 注意：由于TPNS插件名变更xg_flutter_plugin->tpns_flutter_plugin，更新插件时V1.0.4及以上版本请使用tpns_flutter_plugin
@@ -43,6 +43,7 @@
 
 ###   Android
 #### 1. 环境配置
+- V1.3.9 及以上版本（TPNS Android SDK 1.4.4.14）要求 `minSdkVersion >= 19`
 ```groovy
       android: {
          ....

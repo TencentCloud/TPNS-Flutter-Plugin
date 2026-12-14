@@ -1,3 +1,7 @@
+## V1.3.9
+* use TPNS iOS SDK 1.4.0.9
+* use Android SDK 1.4.4.14
+
 ## V1.3.8
 * use TPNS iOS SDK 1.4.0.7
 
